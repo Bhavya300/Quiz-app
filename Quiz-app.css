@@ -1,0 +1,73 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #121212;
+  height: 100vh;
+  color: white;
+}
+.hidden {
+  display: none;
+}
+.container {
+  background-color: #1e1e1e;
+  width: 300px;
+  border-radius: 10px;
+}
+h1 {
+  padding: 20px;
+}
+button {
+  background-color: #6200ea;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button:hover {
+  background-color: #3700b3;
+}
+ul {
+  list-style-type: none;
+  padding: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+li {
+  background-color: #333333;
+  color: white;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 2px;
+  text-align: center;
+  width: 280px;
+  transition: background-color 0s;
+}
+li:hover {
+  background-color: #3700b3;
+  cursor: pointer;
+}
+h2 {
+  margin-bottom: 10px;
+}
+p {
+  margin-bottom: 10px;
+}
+.correct {
+  background-color: green !important;
+}
+.wrong {
+  background-color: red !important;
+}
